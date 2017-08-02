@@ -1,7 +1,7 @@
 # Index
 * [Home][home]
 * [Initialization][init]
-* [Opening a window][window]
+* [Using windows][window]
 * [Handling events][events]
 
 [home]: https://github.com/pyth/sgltk/wiki/Home
