@@ -1,6 +1,6 @@
 # Index
 * [Home][home]
-~~~
+---
 * [Initialization][init]
 * [Using windows][window]
 * [Handling events][events]
