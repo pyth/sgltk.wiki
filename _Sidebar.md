@@ -1,4 +1,4 @@
-# My menu
+# Index
 * [Home][home]
 * [Initialization][init]
 * [Opening a window][window]
