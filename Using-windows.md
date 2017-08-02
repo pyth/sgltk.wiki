@@ -1,10 +1,11 @@
-## Opening a window
-If all you need is an OpenGL context it is sufficient to simply create a object of the *Window* class.
+## OpenGL context
+If all you need is an OpenGL context it is sufficient to simply create an object of the *Window* class.
 ```
 sgltk::Window window("Title", window_width, window_height, window_x_position, window_y_position, SDL_WINDOW_HIDDEN);
 ```
-The last parameter is one or more [SDL_WindowFlags](https://wiki.libsdl.org/SDL_WindowFlags) OR'd together and is optional.
+The last parameter is one or more [SDL_WindowFlags](https://wiki.libsdl.org/SDL_WindowFlags) OR'd together and is optional. The flags SDL_WINDOW_OPENGL and SDL_WINDOW_RESIZABLE are used automatically.
 
+## Window
 If you want to have control over the window's behaviour, you will have to create a subclass of the *Window* class that overrides the *display* function that serves as a draw callback or one of the *handle_** functions to react to user input or other events.
 ```
 class MyWindow : public sgltk::Window {
@@ -12,15 +13,6 @@ class MyWindow : public sgltk::Window {
         glClearColor(0, 0, 0, 1);
 	glClearDepth(1.0);
 	glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
-    }
-    void handle_key_press(const std::string& key, bool pressed) {
-        std::cout << key;
-        if(pressed) {
-            std::cout << " pressed";
-        } else {
-            std::cout << " released";
-        }
-        std::cout << std::endl;
     }
 
     public:
@@ -30,7 +22,7 @@ class MyWindow : public sgltk::Window {
 };
 ```
 
-## Using a window
+## Starting a main loop
 Every new window that you open is unresponsive at first. Your application will have to enter a main loop and process the window's events.
 This can be done manually by calling *poll_events* from within a loop.
 ```
