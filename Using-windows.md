@@ -22,7 +22,7 @@ class MyWindow : public sgltk::Window {
 };
 ```
 
-## Starting a main loop
+## Main loop
 Every new window that you open is unresponsive at first. Your application will have to enter a main loop and process the window's events.
 This can be done manually by calling *poll_events* from within a loop.
 ```
