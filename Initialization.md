@@ -18,5 +18,5 @@ Note that *sgltk* only supporrts OpenGL versions 3.0 to 4.5 and will default to 
 
 By default *sgltk* sets the precission of the depth buffer to 24 bit and that of the stencil buffer to 8 bit. This can be manually changed however.
 ```
-sgltk::App::set_depth_stencil_size(32, 0);
+sgltk::App::set_depth_stencil_size(16, 0);
 ```
