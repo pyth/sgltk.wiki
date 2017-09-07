@@ -1,5 +1,5 @@
 ## Handling events
-Handling events is done from within the *handle_** functions. All the appropriate *handle_** functions will be called by the *poll_events* function whenever you call it manually or oncce per frame by the *run* function. All necessary event informations are provided through function parameters or member variables of the *Window* class.
+Handling events is done from within the *handle_** functions. All the appropriate *handle_** functions will be called by the *poll_events* function whenever you call it manually or once per frame by the *run* function. All necessary event information are provided through function parameters or member variables of the *Window* class.
 ```
 class MyWindow : public sgltk::Window {
     void handle_key_press(const std::string& key, bool pressed) {
