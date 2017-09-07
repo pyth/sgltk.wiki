@@ -60,9 +60,10 @@ A positive value indicates that the point and the frustum are on the opposite si
 
 Additionally the O_Camera class provides a function that allows to setup it's frustum so that it encloses the frustum of another O_Camera or P_Camera object.
 ```
-float offset = 10.0f;                 //The frustum of the camera will be tightly enclosed
-                                      //by the newly calculated frustum. Since this is not always
-                                      //desirable, you can set a value by which to offset the planes
+float offset = 10.0f;                 //The frustum of the camera will be tightly
+                                      //enclosed by the newly calculated frustum.
+                                      //Since this is not always desirable, you can
+                                      //set a value by which to offset the planes
                                       //of the new frustum
 
 glm::vec3 light_direction(5, -3, 2);  //The vector representing the new view direction
