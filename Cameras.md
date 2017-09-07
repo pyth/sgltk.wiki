@@ -66,7 +66,7 @@ float offset = 10.0f;                 //The frustum of the camera will be tightl
                                       //set a value by which to offset the planes
                                       //of the new frustum
 
-glm::vec3 light_direction(5, -3, 2);  //The vector representing the new view direction
+glm::vec3 light_direction(5, -3, 2);  //The new view direction
 sgltk::O_Camera light_camera;
 light_camera.calculate_bounding_frustum(camera, light_direction, offset);
 ```
