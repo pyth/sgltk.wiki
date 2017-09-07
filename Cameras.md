@@ -57,3 +57,15 @@ float far, near, left, right, top, bottom;
 calculate_frustum_distance(point, &far, &near, &left, &right, &top, &bottom);
 ```
 A positive value indicates that the point and the frustum are on the opposite sides of the plane.
+
+Additionally the O_Camera class provides a function that allows to setup it's frustum so that it encloses the frustum of another O_Camera or P_Camera object.
+```
+float offset = 10.0f;                 //The frustum of the camera will be tightly enclosed
+                                      //by the newly calculated frustum. Since this is not always
+                                      //desirable, you can set a value by which to offset the planes
+                                      //of the new frustum
+
+glm::vec3 light_direction(5, -3, 2);  //The vector representing the new view direction
+sgltk::O_Camera light_camera;
+light_camera.calculate_bounding_frustum(camera, light_direction, offset);
+```
