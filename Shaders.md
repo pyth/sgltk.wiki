@@ -10,6 +10,7 @@ In order to load the shader code from a file you need to call *attach_file*.
 my_shader.attach_file("path/to/file", GL_VERTEX_SHADER);
 ```
 This function looks for files in the current working directory first and then in all the directories added to the list of shader file paths by calls to *add_path* in the order they were added.
+
 You can also attach shaders from strings by calling *attach_string*.
 ```
 std::string source_string = "#version 130                        \n"
