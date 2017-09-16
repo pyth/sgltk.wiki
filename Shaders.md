@@ -1,4 +1,3 @@
-## Shaders
 ### Creating a shader
 In order to use a shader you will first need to create an object of the *Shader* class.
 ```
