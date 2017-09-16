@@ -1,10 +1,11 @@
-## Creating a shader
+## Shaders
+### Creating a shader
 In order to use a shader you will first need to create an object of the *Shader* class.
 ```
 sgltk::Shader my_shader;
 ```
 
-## Loading shader code
+### Loading shader code
 In order to load the shader code from a file you need to call *attach_file*.
 ```
 my_shader.attach_file("path/to/file", GL_VERTEX_SHADER);
@@ -40,13 +41,13 @@ my_shader.attach_string(source_string1, GL_VERTEX_SHADER);
 my_shader.attach_string(source_string2, GL_VERTEX_SHADER);
 ```
 
-## Linking the shader
+### Linking the shader
 In order to be able to use the shader, you need to link all the attached shaders.
 ```
 my_shader.link();
 ```
 
-## Transform feedback
+### Transform feedback
 If you want to use transform feedback you will need to specify the attributes to track.
 ```
 std::vector<std::string> variables = {"position_out"};
