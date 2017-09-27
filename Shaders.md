@@ -24,7 +24,7 @@ my_shader.attach_string(source_string, GL_VERTEX_SHADER);
 
 You can attach multiple shaders of the same type.
 ```
-std::string source_string2 = "#version 130                      \n"
+std::string source_string1 = "#version 130                      \n"
                              "vec4 get_position() {             \n"
                              "    return vec4(0, 0, 0, 1);      \n"
                              "}"
