@@ -30,7 +30,7 @@ std::string source_string1 = "#version 130                      \n"
                              "}"
 
 std::string source_string2 = "#version 130                      \n"
-                             "vec4 get_position()               \n"
+                             "vec4 get_position();              \n"
                              "void main() {                     \n"
                              "    gl_Position = get_position(); \n"
                              "    gl_FrontColor =  vec4(1);     \n"
