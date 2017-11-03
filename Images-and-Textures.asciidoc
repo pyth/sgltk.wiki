@@ -1,0 +1,27 @@
+## Images
+### Supported formats
+*sgltk* supports loading images from following file formats: BMP, GIF, JPEG, LBM, PCX, PNG, PNM, TGA, TIFF, WEBP, XCF, XPM, XV.\
+The data contained in an image object is accessible through its *data* member variable.
+
+### Loading and saving images
+To load an image from a file you can either use the appropriate constructor or the *load* function.
+```
+sgltk::Image image;
+image.load("path/to/image");
+```
+If you don't use an absolute path, this function will look for files in the current working directory first and then in all the directories added to the list of image file paths by calls to *add_path* in the order they were added.
+```
+sgltk::Image::add_path("../Pictures");
+image.load("my_picture.png"); //will try to open "./my_picture.png" and if that fails "../Pictures/my_picture.png"
+```
+
+To save an image you can simply use the *save* function.
+```
+image.save("path/to/image"); //relative to the current working directory
+```
+
+### 
+
+## Textures
+### Loading textures
+Textures can be loaded from objects of the *Image* class.
