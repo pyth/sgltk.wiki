@@ -2,7 +2,7 @@
 * [Home][home]
 ---
 * [Initialization][init]
-* [Using windows][window]
+* [Windows][window]
 * [Cameras][camera]
 * [Shaders][shader]
 
