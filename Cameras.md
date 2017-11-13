@@ -35,26 +35,14 @@ camera.update_projection_matrix();
 ## Frustum calculations
 All camera subclasses provide functions to calculate the corner points of their frustum.
 ```
-glm::vec3 near_bottom_left;
-glm::vec3 near_bottom_right;
-glm::vec3 near_top_right;
-glm::vec3 near_top_left;
-glm::vec3 far_bottom_left;
-glm::vec3 far_bottom_right;
-glm::vec3 far_top_right;
-glm::vec3 far_top_left;
-camera.calculate_frustum_points(&near_bottom_left, &near_bottom_right,
-                                &near_top_right, &near_top_left,
-                                &far_bottom_left, &far_bottom_right,
-                                &far_top_right, &far_top_left);
+std::vector<glm::vec3> fpoints = camera.calculate_frustum_points();
 ```
 Since the an infinite perspective camera does not have a far plane, only the four points of the near plane are calculated.
 
 You can also calculate the distance of a point to the frustum planes
 ```
 glm::vec3 point(4, 2, 3);
-float far, near, left, right, top, bottom;
-calculate_frustum_distance(point, &far, &near, &left, &right, &top, &bottom);
+std::vector<float> dist = calculate_frustum_distance(point);
 ```
 A positive value indicates that the point and the frustum are on the opposite sides of the plane.
 
