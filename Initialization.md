@@ -1,6 +1,6 @@
 ## Initialization
 
-Before use *sgltk* you need to initialize it. This is done by calling the *init* function of the *App* class in the *sgltk* namespace.
+Before you use *sgltk* you need to initialize it. This is done by calling the *init* function of the *App* class in the *sgltk* namespace.
 ```
 bool init = sgltk::App::init();
 if(!init) {
