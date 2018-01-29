@@ -14,7 +14,7 @@ While no additional steps are necessary, you may want to set some parameters man
 ```
 sgltk::App::set_gl_version(3, 0);
 ```
-Note that *sgltk* only supporrts OpenGL versions 3.0 to 4.5 and will default to version 3.0 if you try to manually set an invalid OpenGL version!
+Note that *sgltk* only supporrts OpenGL versions 3.0 to 4.6 and will default to version 3.0 if you try to manually set an invalid OpenGL version!
 
 By default *sgltk* sets the precission of the depth buffer to 24 bit and that of the stencil buffer to 8 bit. This can be manually changed however.
 ```
