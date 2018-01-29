@@ -22,7 +22,7 @@ sgltk::App::set_depth_stencil_size(16, 0);
 ```
 
 ## Deinitialization
-Once you're done using *sgltk* you should deinitialize it
+Once you're done using *sgltk* you should deinitialize it.
 ```
 sgltk::App::quit();
 ```
