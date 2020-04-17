@@ -52,4 +52,4 @@ If you want to use transform feedback you will need to specify the attributes to
 std::vector<std::string> variables = {"position_out"};
 my_shader.set_transform_feedback_variables(variables, GL_SEPARATE_ATTRIBS);
 ```
-If the you already have linked the program, it will be re-linked automatically.
+If you already linked the program, it will be re-linked automatically.
